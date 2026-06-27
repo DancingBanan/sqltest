@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "sqltest",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "56c497c5-7614-4d1e-976c-0cb38ba70523",
+			"database_name": "sqltesting"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
